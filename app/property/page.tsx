@@ -26,7 +26,7 @@ const property = {
   bedrooms: 2,
   bathrooms: 2,
   sqft: 1200,
-  image: "/placeholder-property-1.jpg",
+  image: "/images/placeholder-property-1.jpg",
   description:
     "This stunning modern apartment features floor-to-ceiling windows with breathtaking city views, an open-concept living space with a gourmet kitchen, and premium finishes throughout. The spacious bedrooms offer ample natural light and walk-in closets, while the spa-like bathrooms feature high-end fixtures. Located in the heart of downtown, you'll be steps away from shopping, dining, entertainment, and public transportation.",
   features: [
@@ -52,11 +52,11 @@ export default function PropertyDetailPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isFavorite, setIsFavorite] = useState(false);
   const images = [
-    "/placeholder-property-1.jpg",
-    "/placeholder-property-2.jpg",
-    "/placeholder-property-3.jpg",
-    "/placeholder-property-4.jpg",
-    "/placeholder-property-5.jpg",
+    "/images/placeholder-property-1.jpg",
+    "/images/placeholder-property-2.jpg",
+    "/images/placeholder-property-3.jpg",
+    "/images/placeholder-property-4.jpg",
+    "/images/placeholder-property-5.jpg",
   ];
 
   const nextImage = () => {
@@ -120,7 +120,7 @@ export default function PropertyDetailPage() {
           <div className="lg:col-span-2">
             <div className="relative h-96 rounded-2xl overflow-hidden mb-4">
               <Image
-                src={property.image}
+                src={images[currentImageIndex]}
                 alt={property.title}
                 fill
                 className="object-cover"
@@ -371,18 +371,24 @@ export default function PropertyDetailPage() {
                     className="flex border-b border-gray-200 dark:border-gray-700 pb-4 last:border-0 last:pb-0"
                   >
                     <div className="w-20 h-20 rounded-lg overflow-hidden mr-4">
-                      <div className="bg-gray-200 border-2 border-dashed rounded-xl w-full h-full" />
+                      <Image
+                        src={`/images/placeholder-property-${id + 5}.jpg`}
+                        alt={`Similar Property ${id}`}
+                        width={80}
+                        height={80}
+                        className="object-cover"
+                      />
                     </div>
                     <div>
                       <h3 className="font-bold text-gray-900 dark:text-white">
-                        Property {id}
+                        Similar Property {id}
                       </h3>
                       <p className="text-gray-600 dark:text-gray-400 text-sm">
-                        $450,000
+                        ${(400000 + id * 50000).toLocaleString()}
                       </p>
                       <div className="flex text-gray-500 text-sm mt-1">
-                        <span className="mr-3">2 Beds</span>
-                        <span>2 Baths</span>
+                        <span className="mr-3">{2 + id} Beds</span>
+                        <span>{1 + id} Baths</span>
                       </div>
                     </div>
                   </div>
