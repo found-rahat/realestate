@@ -11,8 +11,8 @@ import {
   FaFilter,
 } from "react-icons/fa";
 import { motion } from "framer-motion";
-import Footer from "../footer/page";
-import Header from "../header/page";
+import Footer from "../Component/footer";
+import Header from "../Component/header";
 
 type Property = {
   id: number;
@@ -121,7 +121,7 @@ export default function PropertiesPage() {
       {/* Header */}
       <Header />
 
-      <main className="container mx-auto px-4 py-12">
+      <main className="container mx-auto px-4 py-20">
         <div className="flex justify-between items-center mb-10">
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
             Available Properties

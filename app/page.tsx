@@ -11,8 +11,8 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { motion } from "framer-motion";
-import Footer from "./footer/page";
-import Header from "./header/page";
+import Footer from "./Component/footer";
+import Header from "./Component/header";
 
 // Define property type
 type Property = {

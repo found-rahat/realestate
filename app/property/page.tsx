@@ -14,8 +14,8 @@ import {
 } from "react-icons/fa";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Footer from "../footer/page";
-import Header from "../header/page";
+import Footer from "../Component/footer";
+import Header from "../Component/header";
 
 // Sample property data
 const property = {
@@ -76,7 +76,7 @@ export default function PropertyDetailPage() {
       {/* Header */}
       <Header />
 
-      <main className="container mx-auto px-4 py-8">
+      <main className="container mx-auto px-4 py-20">
         <div className="flex justify-between items-center mb-6">
           <Link
             href="/properties"
