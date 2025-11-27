@@ -11,11 +11,11 @@ const Sidebar = () => {
 
   const menuItems = [
     { name: "Dashboard", href: "/admin/dashboard", icon: "📊" },
-    { name: "Properties", href: "/admin/properties", icon: "🏠" },
-    // { name: 'Listings', href: '/admin/listings', icon: '📋' },
-    // { name: 'Agents', href: '/admin/agents', icon: '👥' },
-    // { name: 'Users', href: '/admin/users', icon: '👤' },
-    { name: "Inquiries", href: "/admin/inquiries", icon: "❓" },
+    { name: "Properties", href: "/admin/properties", icon: "🏢" },
+    { name: "Listings", href: "/admin/listings", icon: "📋" },
+    // { name: "Agents", href: "/admin/agents", icon: "👥" },
+    // { name: "Users", href: "/admin/users", icon: "👤" },
+    // { name: "Inquiries", href: "/admin/inquiries", icon: "❓" },
     { name: "Settings", href: "/admin/settings", icon: "⚙️" },
   ];
 
