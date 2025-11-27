@@ -8,15 +8,46 @@ datasource db {
 }
 
 model User {
-  id                    Int      @id @default(autoincrement())
-  name                  String
-  email                 String   @unique
-  password              String
-  emailVerified         Boolean  @default(false)
-  verificationCode      String?
-  verificationExpires   DateTime?
-  passwordResetCode     String?
-  passwordResetExpires  DateTime?
-  createdAt             DateTime @default(now())
-  updatedAt             DateTime @updatedAt
+  id                   Int      @id @default(autoincrement())
+  name                 String
+  email                String   @unique
+  password             String
+  emailVerified        Boolean  @default(false)
+  verificationCode     String?
+  verificationExpires  DateTime?
+  passwordResetCode    String?
+  passwordResetExpires DateTime?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  properties           PropertiesList[]
+}
+
+model PropertiesList {
+  id              Int            @id @default(autoincrement())
+  user_id         Int
+  property_title  String
+  count_beds      Int
+  count_bath      Int
+  size            Int
+  address         String
+  prices          Float
+  multiple_image  Json           // multiple image URLs as JSON array
+  description     String
+  year_built      Int
+  parking         Boolean?
+  heating         Boolean?
+  cooling         Boolean?
+  map_placeholder String?        // map placeholder or URL
+  status          PropertyStatus @default(Active)
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+
+  user User @relation(fields: [user_id], references: [id])
+}
+
+enum PropertyStatus {
+  sold
+  Active
+  Pending
 }
