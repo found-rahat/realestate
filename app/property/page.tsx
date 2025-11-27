@@ -26,7 +26,7 @@ const property = {
   bedrooms: 2,
   bathrooms: 2,
   sqft: 1200,
-  image: "/images/placeholder-property-1.jpg",
+  image: "/images/placeholder1.jpg",
   description:
     "This stunning modern apartment features floor-to-ceiling windows with breathtaking city views, an open-concept living space with a gourmet kitchen, and premium finishes throughout. The spacious bedrooms offer ample natural light and walk-in closets, while the spa-like bathrooms feature high-end fixtures. Located in the heart of downtown, you'll be steps away from shopping, dining, entertainment, and public transportation.",
   features: [
@@ -52,11 +52,11 @@ export default function PropertyDetailPage() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isFavorite, setIsFavorite] = useState(false);
   const images = [
-    "/images/placeholder-property-1.jpg",
-    "/images/placeholder-property-2.jpg",
-    "/images/placeholder-property-3.jpg",
-    "/images/placeholder-property-4.jpg",
-    "/images/placeholder-property-5.jpg",
+    "/images/placeholder1.jpg",
+    "/images/placeholder2.jpg",
+    "/images/placeholder3.jpg",
+    "/images/placeholder4.jpg",
+    "/images/placeholder5.jpg",
   ];
 
   const nextImage = () => {
@@ -372,7 +372,7 @@ export default function PropertyDetailPage() {
                   >
                     <div className="w-20 h-20 rounded-lg overflow-hidden mr-4">
                       <Image
-                        src={`/images/placeholder-property-${id + 5}.jpg`}
+                        src={`/images/placeholder${id + 5}.jpg`}
                         alt={`Similar Property ${id}`}
                         width={80}
                         height={80}

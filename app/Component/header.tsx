@@ -61,9 +61,6 @@ const Header = () => {
           >
             Contact
           </Link>
-          <button className="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg font-medium transition-colors">
-            Sign In
-          </button>
         </nav>
 
         {/* Mobile menu button */}
@@ -129,11 +126,6 @@ const Header = () => {
             >
               Contact
             </Link>
-            <div className="flex items-center justify-between">
-              <button className="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg font-medium transition-colors mt-2">
-                Sign In
-              </button>
-            </div>
           </div>
         </div>
       )}

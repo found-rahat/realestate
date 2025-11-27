@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@next/font": "^14.2.15",
     "@prisma/internals": "^7.0.1",
     "bcryptjs": "^3.0.3",
     "framer-motion": "^12.23.24",

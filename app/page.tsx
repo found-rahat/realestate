@@ -37,7 +37,7 @@ const properties: Property[] = [
     bedrooms: 2,
     bathrooms: 2,
     sqft: 1200,
-    image: "/images/placeholder-property-1.jpg",
+    image: "/images/placeholder2.jpg",
     featured: true,
   },
   {
@@ -48,7 +48,7 @@ const properties: Property[] = [
     bedrooms: 4,
     bathrooms: 3,
     sqft: 2500,
-    image: "/images/placeholder-property-2.jpg",
+    image: "/images/placeholder3.jpg",
     featured: true,
   },
   {
@@ -59,7 +59,7 @@ const properties: Property[] = [
     bedrooms: 5,
     bathrooms: 4.5,
     sqft: 4200,
-    image: "/images/placeholder-property-3.jpg",
+    image: "/images/placeholder4.jpg",
     featured: true,
   },
   {
@@ -70,7 +70,7 @@ const properties: Property[] = [
     bedrooms: 1,
     bathrooms: 1,
     sqft: 650,
-    image: "/images/placeholder-property-4.jpg",
+    image: "/images/placeholder5.jpg",
   },
   {
     id: 5,
@@ -80,7 +80,7 @@ const properties: Property[] = [
     bedrooms: 3,
     bathrooms: 2.5,
     sqft: 1800,
-    image: "/images/placeholder-property-5.jpg",
+    image: "/images/placeholder6.jpg",
   },
   {
     id: 6,
@@ -90,7 +90,7 @@ const properties: Property[] = [
     bedrooms: 3,
     bathrooms: 2,
     sqft: 1600,
-    image: "/images/placeholder-property-6.jpg",
+    image: "/images/placeholder7.jpg",
   },
 ];
 
